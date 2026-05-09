@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hadroh SMPI Al-Wahab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; }
+        .font-arab { font-family: 'Amiri', serif; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F766E',
+                        secondary: '#F59E0B',
+                        dark: '#1E293B',
+                    },
+                    fontFamily: {
+                        amiri: ['Amiri', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-dark">
+    <!-- Navigasi -->
+    <nav class="bg-primary text-white fixed w-full z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white text-primary rounded-full flex items-center justify-center font-bold text-lg">AW</div>
+                <div>
+                    <h1 class="font-bold text-lg">Hadroh SMPI Al-Wahab</h1>
+                    <p class="text-xs opacity-80">Menjaga Tradisi, Menebar Keberkahan</p>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-6">
+                <a href="#beranda" class="hover:text-secondary transition">Beranda</a>
+                <a href="#profil" class="hover:text-secondary transition">Profil</a>
+                <a href="#jadwal" class="hover:text-secondary transition">Jadwal Kegiatan</a>
+                <a href="#galeri" class="hover:text-secondary transition">Galeri</a>
+                <a href="#kontak" class="hover:text-secondary transition">Kontak</a>
+            </div>
+            <button class="md:hidden text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-28 pb-16 bg-gradient-to-br from-primary/10 to-secondary/10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="font-amiri text-[clamp(2rem,5vw,3.5rem)] font-bold text-primary mb-4">Hadroh SMPI Al-Wahab</h2>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-gray-700">Seni musik Islam yang mengagungkan nama Allah dan Rasul-Nya, sebagai wadah pengembangan bakat dan akhlak siswa SMPI Al-Wahab.</p>
+            <a href="#profil" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium transition shadow-lg hover:shadow-xl">Kenali Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <!-- Profil -->
+    <section id="profil" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-center text-primary mb-12">Profil Ekstrakurikuler</h2>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h3 class="text-xl font-semibold mb-3">Tentang Kami</h3>
+                    <p class="text-gray-700 mb-4 leading-relaxed">Hadroh SMPI Al-Wahab adalah salah satu ekstrakurikuler unggulan yang bertujuan melestarikan seni budaya Islam, melatih kebersamaan, kedisiplinan, dan kecintaan siswa terhadap syiar Islam. Kegiatan ini terbuka bagi seluruh siswa yang ingin belajar dan mengembangkan bakat di bidang seni suara dan musik Islam.</p>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-3">Visi & Misi</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li><strong>Visi:</strong> Menjadi wadah pembinaan karakter dan seni yang berlandaskan nilai-nilai Islam.</li>
+                        <li><strong>Misi:</strong> Melestarikan tradisi hadroh, melatih kekompakan, dan menumbuhkan rasa cinta terhadap agama dan budaya bangsa.</li>
+                    </ul>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg">
+                    <img src="https://picsum.photos/id/1019/600/400" alt="Foto Kegiatan Hadroh" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Kegiatan -->
+    <section id="jadwal" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-center text-primary mb-12">Jadwal Latihan & Kegiatan</h2>
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-md p-6">
+                <div class="space-y-4">
+                    <div class="border-l-4 border-secondary pl-4 py-2">
+                        <h3 class="font-semibold text-lg">Latihan Rutin</h3>
+                        <p class="text-gray-700">Setiap Hari Selasa & Kamis | Pukul 15.00 - 17.00 WIB</p>
+                        <p class="text-sm text-gray-500">Lokasi: Aula SMPI Al-Wahab</p>
+                    </div>
+                    <div class="border-l-4 border-secondary pl-4 py-2">
+                        <h3 class="font-semibold text-lg">Persiapan Penampilan</h3>
+                        <p class="text-gray-700">Setiap Hari Sabtu | Pukul 08.00 - 11.00 WIB</p>
+                        <p class="text-sm text-gray-500">Lokasi: Halaman Sekolah / Masjid</p>
+                    </div>
+                    <div class="border-l-4 border-secondary pl-4 py-2">
+                        <h3 class="font-semibold text-lg">Penampilan & Acara</h3>
+                        <p class="text-gray-700">Sesuai undangan atau jadwal acara sekolah (Maulid Nabi, Hari Besar Islam, dll)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-center text-primary mb-12">Galeri Kegiatan</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="https://picsum.photos/id/1027/400/300" alt="Galeri 1" class="rounded-lg hover:scale-105 transition shadow-sm">
+                <img src="https://picsum.photos/id/1031/400/300" alt="Galeri 2" class="rounded-lg hover:scale-105 transition shadow-sm">
+                <img src="https://picsum.photos/id/1048/400/300" alt="Galeri 3" class="rounded-lg hover:scale-105 transition shadow-sm">
+                <img src="https://picsum.photos/id/1059/400/300" alt="Galeri 4" class="rounded-lg hover:scale-105 transition shadow-sm">
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-16 bg-primary/5">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-center text-primary mb-12">Hubungi Kami</h2>
+            <div class="max-w-xl mx-auto bg-white rounded-xl shadow-lg p-8">
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-center gap-3">
+                        <i class="fa fa-map-marker text-secondary text-xl"></i>
+                        <p>Jl. Contoh No. 123, Jakarta - Indonesia</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa fa-phone text-secondary text-xl"></i>
+                        <p>+62 812-3456-7890 (Bpk. Ahmad - Pembina)</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i class="fa fa-envelope text-secondary text-xl"></i>
+                        <p>hadroh.alwahab@sekolah.sch.id</p>
+                    </div>
+                </div>
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Nama Lengkap</label>
+                        <input type="text" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Pesan / Pertanyaan</label>
+                        <textarea rows="4" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white py-2.5 rounded-lg font-medium transition">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">&copy; 2026 Hadroh SMPI Al-Wahab. Seluruh Hak Cipta Dilindungi.</p>
+            <p class="text-sm text-gray-400">Dibuat dengan penuh keberkahan untuk syiar Islam dan kemajuan siswa.</p>
+        </div>
+    </footer>
+</body>
+</html>
